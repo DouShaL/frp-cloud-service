@@ -1,0 +1,68 @@
+# Converted from frp/frpc.ini for frp v0.54.0 (DGX Spark / Linux ARM64).
+serverAddr = "YOUR_FRPS_PUBLIC_IP_OR_DOMAIN"
+serverPort = 7000
+# Match the INI client's QUIC transport and shared token.
+auth.method = "token"
+auth.token = "REPLACE_WITH_YOUR_FRPS_TOKEN"
+transport.protocol = "quic"
+transport.tcpMux = true
+transport.heartbeatInterval = 30
+transport.heartbeatTimeout = 90
+
+# INI use_compression/use_encryption are both false; defaults are false.
+
+[[proxies]]
+name = "sunshine-tcp-47984"
+type = "tcp"
+localIP = "127.0.0.1"
+localPort = 47984
+remotePort = 47984
+
+[[proxies]]
+name = "sunshine-tcp-47989"
+type = "tcp"
+localIP = "127.0.0.1"
+localPort = 47989
+remotePort = 47989
+
+[[proxies]]
+name = "sunshine-tcp-47990"
+type = "tcp"
+localIP = "127.0.0.1"
+localPort = 47990
+remotePort = 47990
+
+[[proxies]]
+name = "sunshine-tcp-48010"
+type = "tcp"
+localIP = "127.0.0.1"
+localPort = 48010
+remotePort = 48010
+
+[[proxies]]
+name = "sunshine-udp-48010"
+type = "udp"
+localIP = "127.0.0.1"
+localPort = 48010
+remotePort = 48010
+
+[[proxies]]
+name = "sunshine-udp-47998"
+type = "udp"
+localIP = "127.0.0.1"
+localPort = 47998
+remotePort = 47998
+
+[[proxies]]
+name = "sunshine-udp-47999"
+type = "udp"
+localIP = "127.0.0.1"
+localPort = 47999
+remotePort = 47999
+
+[[proxies]]
+name = "sunshine-udp-48000"
+type = "udp"
+localIP = "127.0.0.1"
+localPort = 48000
+remotePort = 48000
